@@ -1,0 +1,41 @@
+name: Adgang til modellen
+description: Bed om adgang til det private repo med hele modellen
+title: "Adgang: "
+labels: ["adgang"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sager her er offentlige, så alle kan læse det, du skriver. Vil du helst holde anmodningen for dig selv, så skriv til thor@thormartinbaerug.com i stedet. Det foretrækker jeg også, hvis der er noget, der ikke skal ud.
+  - type: input
+    id: navn
+    attributes:
+      label: Navn
+    validations:
+      required: true
+  - type: input
+    id: institution
+    attributes:
+      label: Institution
+      description: Universitet, museum, arkiv, firma eller privat
+    validations:
+      required: true
+  - type: textarea
+    id: formaal
+    attributes:
+      label: Hvad vil du bruge adgangen til
+    validations:
+      required: true
+  - type: input
+    id: github
+    attributes:
+      label: Brugernavn på GitHub
+    validations:
+      required: true
+  - type: checkboxes
+    id: vilkaar
+    attributes:
+      label: Vilkår
+      options:
+        - label: Jeg bruger modellen på licensvilkårene, og kommerciel brug kræver en skriftlig licens
+          required: true
