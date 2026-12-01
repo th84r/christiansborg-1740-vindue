@@ -1,8 +1,32 @@
 # Det første Christiansborg i 3D
 
-Jeg er ved at genopbygge Christian 6.s slot på Slotsholmen i København som en kildebaseret 3D-model. Slottet blev bygget 1733 til 1745 og brændte 26. februar 1794, og modellen viser det, som det stod lørdag 6. juni 1761 kl. 9.07, den morgen Venus gik hen over solen.
+Jeg er ved at genopbygge Christian 6.s slot på Slotsholmen i København som en kildebaseret 3D-model. Slottet blev bygget 1733 til 1745 og brændte 26. februar 1794. Modellen viser det, som det stod lørdag 6. juni 1761, den morgen Venus gik hen over solen.
 
-Selve modellen ligger i et privat repo. Her ligger et vindue ind til den, med udvalgte billeder, kilderne og tallene for, hvor sikker den er.
+Selve modellen ligger i et privat repo. Her ligger et vindue ind til den, med en film, udvalgte billeder, kilderne og tallene for, hvor sikker den er.
+
+## Filmen
+
+[![Slottet ved solopgang 6. juni 1761, set fra sydøst](billeder/oversigt.jpg)](film/christiansborg-1761_2026-12-01.mp4)
+
+[Se filmen](film/christiansborg-1761_2026-12-01.mp4), 31 sekunder i 4:5 med lyd. Slottet rejser sig i hvidt af grundplanen fra kl. 3.12, solen står op, og kameraet går ned mod portalen på Slotspladsen. Derefter ses Slotsholmen fra oven og til sidst slottet i modlys mod solen over Øresund.
+
+Filmen er renderet natten til 1. december 2026 fra modellens version `da5a62d`. Filmen og billederne kan også ses på [fornland.com/tvilling](https://www.fornland.com/tvilling). Hvordan den og billederne er lavet, og hvad der stadig er forkert i dem, står i [film/README.md](film/README.md).
+
+## Billederne
+
+![Slottet set fra sydøst ved solopgang](billeder/oversigt.jpg)
+
+![Ridebanefacaden og tårnet i modlys mod solen over Øresund](billeder/modlys.jpg)
+
+![Portalen mod Slotspladsen](billeder/portal.jpg)
+
+Renderet i Blender 5.3 med Cycles på min egen Mac. Ingen billeder er lavet eller ændret med AI. De viser min bedste vurdering af slottet i dag og skal ikke læses som et facit.
+
+## Øjeblikket
+
+Solens centrum stod i horisonten kl. 3.21 middelsoltid. Klokken 3.39 begyndte Borrebye på observatoriet på Rundetårn sin første måling af Venus på solskiven og skrev, at planeten var farvet, og at dens rand stod uskarpt. Omregningen af hans urtal til klokkeslæt er min egen. Solen stod da halvanden grad over horisonten, og slotspladsfacaden lå i det lave røde lys.
+
+Solens og Venus' stilling er regnet med JPL Horizons, DE441, for Slotsholmen. Vejret bygger på Videnskabernes Societets almanak for 1763 med vejret for hver dag i 1761, Adresse-Contoirs Efterretninger nr. 42 og Luxdorphs dagbog. Disen og farven ved solopgang er mit skøn, for ingen i København skrev dem ned.
 
 ## Få adgang
 
@@ -12,29 +36,21 @@ Forskere, museer, studerende og andre, der vil se modellen igennem, får gerne a
 
 Har du ikke noget imod, at anmodningen er offentlig, kan du også oprette en [sag her i vinduet](../../issues/new?template=adgang.yml).
 
-## Billederne
-
-![Slottet og ridebaneanlægget set fra luften mod øst](billeder/luft.jpg)
-
-![Slotspladsfacaden](billeder/slotspladsen.jpg)
-
-![Slotsgården mod tårnet](billeder/slotsgaarden.jpg)
-
-Testrenderinger fra 29.11.2026, renderet i Blender uden AI-lag. De viser en tidlig udgave af modellen, før sidefacaderne blev bygget efter Nationalmuseets blade, og de skal ikke læses som et facit. Den endelige film og de endelige stillbilleder kommer her, når modellen er færdig og efterprøvet.
-
 ## Sådan er modellen bygget
 
 Hvert bygningselement har et kildeark med kilde, side, planche og pixel og to domme. Den ene, `sikkerhed`, siger på en skala fra 1, bevaret og målt, til 7, hypotese, hvor godt formen og målene er kendt. Den anden, `belaeg_1761`, siger fra A til E, hvilket belæg der er for, at elementet så sådan ud i 1761. Hvor kilderne er uenige, er begge skrevet ned med valget og begrundelsen.
 
-Målene er aflæst i dansk fod, 0,31385 m, og Thurahs tekstmål passer på dagens omrids i OpenStreetMap inden for 0,2 til 1,2 m. Ridebaneanlægget og Marmorbroen står endnu og er målt op i skråfoto fra 2023 og 2025, så de er modellens faste målepunkt. Selve modelleringen sker i Blender, styret af Python, og AI må aldrig ændre arkitekturen.
+Målene er aflæst i dansk fod, 0,31385 m, og Thurahs tekstmål passer på dagens omrids i OpenStreetMap inden for 0,2 til 1,2 m. Ridebaneanlægget og Marmorbroen står endnu og er målt op i skråfoto fra 2023 og 2025, så de er modellens faste målepunkt. Selve modelleringen sker i Blender, styret af Python. Arkitekturen kommer alene af kildearkenes mål, og intet billedværktøj med AI rører den.
 
-Projektet er mit, og jeg styrer det. Aflæsningerne, kildearkene og koden laves for en stor del af Claude Code-agenter, som jeg bruger som værktøj, og hver commit, en agent har været med til, er mærket sådan i repoet.
+Projektet er mit, og jeg styrer det. Aflæsningerne, kildearkene og koden laves for en stor del med Anthropics sprogmodel Opus 5.5, som jeg bruger som værktøj, og hver commit, modellen har været med til, er mærket sådan i repoet.
 
 ## Hvor sikker er modellen
 
-Modellen er foreløbig. Facaderne, taget og tårnet er tilsammen 33.587 m², og vejet efter flade har 45 procent af det byggede sikkerhed 4 til 7 for form og mål, altså en tegning uden målestok, et perspektiv, en analogi eller en hypotese. For tilstanden i 1761 har 55 procent kun belæg C til E, det vil sige projekttegningerne fra 1746, en slutning eller en analogi.
+Modellen er foreløbig. Facaderne, taget og tårnet er tilsammen 33.587 m², og vejet efter flade har 45 procent af det byggede sikkerhed 4 til 7 for form og mål, altså en tegning uden målestok, et perspektiv, en analogi eller en hypotese. For tilstanden i 1761 har 55 procent kun belæg C til E, det vil sige projekttegningerne fra 1746, et skøn eller en analogi.
 
-Standardværket, Hakon Lunds kapitel i Christiansborg Slot fra 1975, har jeg ikke læst endnu, og de fleste dateringer hviler på Carl Bruuns referater uden noter. Slotspladsfløjens gårdfacade har ingen opstalt og er stadig en analogi.
+Jeg har endnu ikke læst standardværket, Hakon Lunds kapitel i Christiansborg Slot fra 1975, og de fleste dateringer hviler på Carl Bruuns referater uden noter. Slotspladsfløjens gårdfacade har ingen opstalt og er stadig en analogi. Byen omkring slottet står efter Geddes kort med enklere huse end slottet, og husene uden for voldene er foreløbig blokke.
+
+Den første historikergennemgang er lavet af en selvstændig AI-agent, der læste modellen op mod kilderne uden at have bygget den. En gennemgang ved arkitekturhistorikere har ikke fundet sted endnu, og den er det næste, jeg ønsker mig.
 
 ## Kilderne
 
@@ -48,10 +64,12 @@ Kildefilerne ligger hos institutionerne og hentes derfra. Hver kilde har sine eg
 | Nationalmuseet, inv. 1233-115 til 1233-127 | Opstalter af sidefacaderne og gårdfacaderne med målestok i alen |
 | Louis-Augustin Le Clerc, snit gennem hovedfacaden, ca. 1747, SMK KKSgb9095 | Kontrol af profiler og højder |
 | Jacopo Fabris, tilskrevet, Parti fra København med Børsen og Christiansborg, olie, ca. 1760 | Den eneste farvekilde i olie |
-| Regia Danorum Christiansborg, stik 1761, Det Kgl. Bibliotek 396405 | Slottet i 1761 |
+| Regia Danorum Christiansborg, stik med «Anno 1761» i titlen, Det Kgl. Bibliotek 396405, dateret 1761 til 1769 | Slottet omkring 1761 |
 | Carl Bruun, Kjøbenhavn, tredje del, 1901 | Bygningshistorie og ændringer efter 1746 |
 | O. v. Munthe af Morgenstierne, Nicolai Eigtved, 1924 | Eigtveds arbejder på slottet og pladserne |
-| Christian Horrebow og observationerne på Rundetårn 6. juni 1761 | Øjeblikket, klokkeslættet og vejret |
+| Observationsprotokollen fra Rundetårn 6. juni 1761, læst i gengivelse hos Carsten Sønderskov Jørgensen, speciale 2017, og Christian Horrebows afhandling 1765 | Øjeblikket og klokkeslættet |
+| Videnskabernes Societets almanak for 1763, Adresse-Contoirs Efterretninger 1761 og Luxdorphs dagbog | Vejret |
+| Johann Adolph Scheibe, Die Patrioten, 1760, autograf partitur i Staatsbibliothek zu Berlin | Filmens musik |
 | Dataforsyningen og OpenStreetMap | Terræn, skråfoto og dagens omrids |
 
 ## Kommerciel licens
