@@ -32,7 +32,7 @@ Solens og Venus' stilling er regnet med JPL Horizons, DE441, for Slotsholmen. Ve
 
 Forskere, museer, studerende og andre, der vil se modellen igennem, får gerne adgang til hele repoet med kildeark, mål, aflæsninger og kode.
 
-**[Skriv til mig for adgang](mailto:thor@thormartinbaerug.com?subject=Adgang%20til%20Christiansborg%201740&body=Hej%20Thor%0A%0AJeg%20vil%20gerne%20have%20adgang%20til%20Det%20f%C3%B8rste%20Christiansborg%20i%203D.%0A%0ANavn%3A%0AInstitution%3A%0AHvad%20jeg%20vil%20bruge%20adgangen%20til%3A%0ABrugernavn%20p%C3%A5%20GitHub%3A%0A%0AVenlig%20hilsen%0A)**, eller skriv til thor@thormartinbaerug.com med dit navn, din institution, hvad du vil bruge adgangen til, og dit brugernavn på GitHub. Så inviterer jeg dig som samarbejdspartner på repoet. Adgangen gives på licensvilkårene og kan trækkes tilbage.
+**[Skriv til mig for adgang](mailto:thor@thormartinbaerug.com?subject=Adgang%20til%20Fornland%20Tvilling%2C%20Christiansborg&body=Hej%20Thor%0A%0AJeg%20vil%20gerne%20have%20adgang%20til%20Det%20f%C3%B8rste%20Christiansborg%20i%203D.%0A%0ANavn%3A%0AInstitution%3A%0AHvad%20jeg%20vil%20bruge%20adgangen%20til%3A%0ABrugernavn%20p%C3%A5%20GitHub%3A%0A%0AVenlig%20hilsen%0A)**, eller skriv til thor@thormartinbaerug.com med dit navn, din institution, hvad du vil bruge adgangen til, og dit brugernavn på GitHub. Så inviterer jeg dig som samarbejdspartner på repoet. Adgangen gives på licensvilkårene og kan trækkes tilbage.
 
 Har du ikke noget imod, at anmodningen er offentlig, kan du også oprette en [sag her i vinduet](../../issues/new?template=adgang.yml).
 
